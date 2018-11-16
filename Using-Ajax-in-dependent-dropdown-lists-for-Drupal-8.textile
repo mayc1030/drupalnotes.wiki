@@ -1,1 +1,3 @@
+Supongamos que tiene TRES listas desplegables, necesita cambiar en el segundo valor dependiendo de la elección de la primera y el tercer valor dependiendo la elección de la segunda. Primero debe agregar la lista de 
+
 "CODE":https://github.com/mayc1030/drupalnotes/blob/master/Modules/ddlf/src/Form/ddlForm.php
